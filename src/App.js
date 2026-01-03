@@ -1304,18 +1304,12 @@ const dictionaryData = {
 ]
 };
 
-// ============================================
-//  DON'T EDIT BELOW THIS LINE
-// ============================================
-
 const App = () => {
   const [currentPage, setCurrentPage] = useState('home');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedLetter, setSelectedLetter] = useState('ALL');
 
-  const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
-  
-  // Featured terms for homepage
+  const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''); 
   const featuredTerms = [
     { name: 'Supernova', icon: Zap, desc: "MultiversX's major protocol upgrade achieving sub-second finality by decoupling execution from consensus" },
     { name: 'Gas', icon: Fuel, desc: 'The unit measuring computational work on MultiversX - every action costs gas to prevent spam' },
@@ -1324,13 +1318,9 @@ const App = () => {
     { name: 'Battle of Nodes', icon: Zap, desc: 'Community-wide competitive stress testing event for the Supernova upgrade' },
     { name: 'Finality', icon: Clock, desc: 'The point at which a transaction becomes irreversible and permanent on-chain' }
   ];
-
-  // Flatten all dictionary entries
   const allEntries = useMemo(() => {
     return Object.values(dictionaryData).flat();
   }, []);
-
-  // Filter entries based on search and selected letter
   const filteredEntries = useMemo(() => {
     let entries = allEntries;
     
@@ -1402,24 +1392,20 @@ const App = () => {
   );
 
   const DictionaryPage = () => {
-  // Get letters that have entries
   const availableLetters = Object.keys(dictionaryData).sort();
   
-  // Group entries by letter for display
   const groupedEntries = useMemo(() => {
     if (searchQuery) {
-      // If searching, show filtered results without grouping
       return null;
     }
     
     if (selectedLetter === 'ALL') {
-      // Group all entries by letter
+
       return availableLetters.map(letter => ({
         letter,
         entries: dictionaryData[letter]
       }));
     } else {
-      // Show only selected letter
       return [{
         letter: selectedLetter,
         entries: dictionaryData[selectedLetter] || []
@@ -1463,7 +1449,7 @@ const App = () => {
                 onClick={() => {
                   setSelectedLetter(letter);
                   setSearchQuery('');
-                  // Scroll to letter section
+                
                   const element = document.getElementById(`letter-${letter}`);
                   if (element) {
                     element.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1519,7 +1505,6 @@ const App = () => {
               </div>
             )
           ) : (
-            // Alphabetical grouped view
             groupedEntries && groupedEntries.map(({ letter, entries }) => (
               entries.length > 0 && (
                 <div key={letter} id={`letter-${letter}`} className="scroll-mt-8">
