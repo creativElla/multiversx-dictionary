@@ -1,70 +1,54 @@
-# Getting Started with Create React App
+# MultiversX Dictionary
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A reference tool for builders navigating the MultiversX blockchain ecosystem.
 
-## Available Scripts
+## Live Demo
 
-In the project directory, you can run:
+**[multiversx-dictionary.vercel.app](https://multiversx-dictionary.vercel.app)**
 
-### `npm start`
+## Why This Exists
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Building on MultiversX is exciting, but let's be honest - the learning curve can be steep. Between `EGLD` vs `eGLD`, understanding `nonces`, `epochs`, and navigating timestamp conventions, there's a lot to keep track of.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This dictionary is for anyone who's ever found themselves:
+- Switching between docs, forums, and GitHub issues to understand a term
+- Wondering if they should use seconds or milliseconds (spoiler: it matters!)
+- Trying to explain MultiversX concepts to their team
 
-### `npm test`
+It's a single source of truth for the terminology, conventions, and patterns that make MultiversX work.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## What's Inside
 
-### `npm run build`
+- **Clear definitions** for blockchain-specific and MultiversX-native terms
+- **Practical context** on when and how to use different concepts
+- **Common pitfalls** highlighted (like those pesky timestamp bugs)
+- **Search functionality** to find what you need quickly
+- **Categories** to browse by topic
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Built With
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React
+- Tailwind CSS
+- Deployed on Vercel
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Contributing
 
-### `npm run eject`
+Found a term that needs clarification? Notice something missing? Contributions are welcome!
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The goal is to make this resource as helpful as possible for the entire MultiversX community - whether you're shipping your first dApp or building complex protocols.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Roadmap
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Some ideas for where this could go:
+- Code examples for common patterns
+- Links to relevant documentation
+- Community-contributed definitions
+- Multi-language support
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Connect
 
-## Learn More
+Building something on MultiversX? I'd love to hear about it. This project grew from spending time in the ecosystem and wanting to give back something useful.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+*Making MultiversX more accessible, one term at a time.*
